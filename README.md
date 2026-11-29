@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Code Doctor development has moved to [Adihtya/code-doctor](https://github.com/Adihtya/code-doctor). Use the maintained repository for installation, updates, and issues.
+> In Claude Code, run `/plugin install code-doctor --marketplace Adihtya/code-doctor`.
+
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
